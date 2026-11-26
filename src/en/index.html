@@ -1,107 +1,89 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>articles — b0510</title>
+        <meta name="description" content="CTF write-ups, security research and technical articles by b0510" />
+        <link rel="icon" href="../../public/favicon.ico" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="../../public/favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="../../public/favicon-16x16.png" />
+        <link rel="apple-touch-icon" href="../../public/apple-touch-icon.png" />
+        <link rel="manifest" href="../../public/site.webmanifest" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;family=Berkeley+Mono&amp;display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="../css/main.css" />
+        <script src="../js/theme.js"></script>
+    </head>
 
-<head>
-    <meta charset="utf-8">
-    <script>
-        (function () {
-            try {
-                var t = localStorage.getItem('theme');
-                if (t !== 'light' && t !== 'dark') {
-                    t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-                }
-                document.documentElement.setAttribute('data-theme', t);
-            } catch (e) {}
-        })();
-    </script>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>articles — b0510</title>
-    <meta name="description" content="CTF write-ups, security research and technical articles by b0510">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Berkeley+Mono&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="../css/artcles.css">
-</head>
+    <body>
+        <header>
+            <div class="header-inner">
+                <a href="../../index.html" class="site-title">b0510</a>
+                <nav>
+                    <a href="../../index.html#projects">projects</a>
+                    <a href="../../index.html#contact">contact</a>
+                    <label class="theme-toggle" title="Toggle theme">
+                        <input type="checkbox" id="themeToggle" aria-label="Toggle dark mode" />
+                        <span class="track">
+                            <svg viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="4" />
+                                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+                            </svg>
+                            <svg viewBox="0 0 24 24">
+                                <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+                            </svg>
+                        </span>
+                        <span class="thumb"></span>
+                    </label>
+                </nav>
+            </div>
+        </header>
 
-<body>
+        <div class="site-wrap">
+            <main>
+                <div class="page-header">
+                    <h1>articles &amp; write-ups</h1>
+                    <p>CTF write-ups, security research, and technical notes.</p>
+                </div>
 
-    <header>
-        <div class="header-inner">
-            <a href="../../index.html" class="site-title">b0510</a>
-            <nav>
-                <a href="../../index.html#about">about</a>
-                <a href="../../index.html#projects">projects</a>
-                <a href="../../index.html#contact">contact</a>
-                <span class="lang-switcher">
-                    <a href="index.html" class="active">en</a>
-                    <span>/</span>
-                    <a href="../it/index.html">it</a>
-                </span>
-                <label class="theme-toggle" title="Toggle theme">
-                    <input type="checkbox" id="themeToggle" aria-label="Toggle dark mode">
-                    <span class="track">
-                        <svg viewBox="0 0 24 24">
-                            <circle cx="12" cy="12" r="4" />
-                            <path
-                                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
-                        </svg>
-                        <svg viewBox="0 0 24 24">
-                            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
-                        </svg>
-                    </span>
-                    <span class="thumb"></span>
-                </label>
-            </nav>
+                <p class="section-title">write-ups</p>
+                <div class="article-list">
+                    <div class="article-item">
+                        <span class="article-date">Nov 26 2026</span>
+                        <div>
+                            <a class="article-title" href="articles/deliverysupport.html">Srdnlen CTF — DeliverySupport</a>
+                            <p class="article-desc">Forging a Preact VNode over postMessage to execute script on the widget origin and exfiltrate its flag cookie.</p>
+                            <div class="article-tags">
+                                <span class="tag">Web</span>
+                                <span class="tag">Preact</span>
+                                <span class="tag">Type Confusion</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="article-item">
+                        <span class="article-date">Aug 7 2026</span>
+                        <div>
+                            <a class="article-title" href="articles/babyrf.html">L3ak CTF — BabyRF</a>
+                            <p class="article-desc">An easy steganography challenge I solved during L3ak CTF 2026.</p>
+                            <div class="article-tags">
+                                <span class="tag">Hardware</span>
+                                <span class="tag">RF</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <a class="back-link" href="../../index.html">← back to home</a>
+            </main>
         </div>
-    </header>
 
-    <div class="site-wrap">
-        <main>
-
-            <div class="page-header">
-                <h1>articles &amp; write-ups</h1>
-                <p>CTF write-ups, security research, and technical notes.</p>
+        <footer>
+            <div class="inner">
+                <p>&copy; 2026 Federico Bosio</p>
+                <a href="https://github.com/bosioF" target="_blank" rel="noopener noreferrer">github.com/bosioF</a>
             </div>
-
-            <p class="section-title">write-ups</p>
-
-            <!-- when articles exist, replace .empty-state with .article-list items
-            <div class="empty-state">
-                <p>// nothing published yet</p>
-                <p class="note">Write-ups and articles will appear here. Check back soon.</p>
-            </div>
-            -->
-      <div class="article-list">
-        <div class="article-item">
-          <span class="article-date">Aug 7 2026</span>
-          <div class="article-content">
-            <a class="article-title" href="articles/babyrf.html">L3ak CTF - BabyRF</a>
-            <p class="article-desc">An easy steganography challenge I solved during L3ak CTF 2026.</p>
-            <div class="article-tags">
-              <span class="tag">Hardware</span>
-              <span class="tag">Rf</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-            <div class="back-link">
-                <a href="../../index.html">← back to home</a>
-            </div>
-
-        </main>
-    </div>
-
-    <footer>
-        <div class="inner">
-            <p>&copy; 2026 Federico Bosio</p>
-            <a href="https://github.com/bosioF" target="_blank">github.com/bosioF</a>
-        </div>
-    </footer>
-
-    <script src="../js/theme.js"></script>
-</body>
-
+        </footer>
+    </body>
 </html>

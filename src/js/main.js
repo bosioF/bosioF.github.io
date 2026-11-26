@@ -10,7 +10,7 @@ const randomHexString = length => {
     return result.join('');
 };
 
-hex = randomHexString(12)
+const hex = randomHexString(12);
 
 const commands = {
   whoami: 'b0510@RootRunners',
@@ -53,11 +53,4 @@ termInput.addEventListener('keydown', function (e) {
 function escHtml(s) {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
-
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', e => {
-    const target = document.querySelector(a.getAttribute('href'));
-    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
-  });
-});
 

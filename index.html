@@ -2,34 +2,19 @@
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <script>
-            (function () {
-                try {
-                    var t = localStorage.getItem("theme");
-                    if (t !== "light" && t !== "dark") {
-                        t = window.matchMedia(
-                            "(prefers-color-scheme: dark)",
-                        ).matches
-                            ? "dark"
-                            : "light";
-                    }
-                    document.documentElement.setAttribute("data-theme", t);
-                } catch (e) {}
-            })();
-        </script>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>b0510</title>
-        <meta
-            name="description"
-            content="b0510 — CTF player & cybersecurity enthusiast"
-        />
+        <meta name="description" content="b0510 — CTF player & cybersecurity enthusiast" />
+        <link rel="icon" href="public/favicon.ico" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="public/favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="public/favicon-16x16.png" />
+        <link rel="apple-touch-icon" href="public/apple-touch-icon.png" />
+        <link rel="manifest" href="public/site.webmanifest" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Berkeley+Mono&display=swap"
-            rel="stylesheet"
-        />
+        <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&amp;family=Berkeley+Mono&amp;display=swap" rel="stylesheet" />
         <link rel="stylesheet" href="src/css/main.css" />
+        <script src="src/js/theme.js"></script>
     </head>
 
     <body>
@@ -37,28 +22,19 @@
             <div class="header-inner">
                 <a href="index.html" class="site-title">b0510</a>
                 <nav>
-                    <a href="#about">about</a>
                     <a href="#skills">skills</a>
                     <a href="#projects">projects</a>
                     <a href="src/en/index.html">articles</a>
                     <a href="#contact">contact</a>
                     <label class="theme-toggle" title="Toggle theme">
-                        <input
-                            type="checkbox"
-                            id="themeToggle"
-                            aria-label="Toggle dark mode"
-                        />
+                        <input type="checkbox" id="themeToggle" aria-label="Toggle dark mode" />
                         <span class="track">
                             <svg viewBox="0 0 24 24">
                                 <circle cx="12" cy="12" r="4" />
-                                <path
-                                    d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"
-                                />
+                                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
                             </svg>
                             <svg viewBox="0 0 24 24">
-                                <path
-                                    d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"
-                                />
+                                <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
                             </svg>
                         </span>
                         <span class="thumb"></span>
@@ -69,88 +45,34 @@
 
         <div class="site-wrap">
             <main>
-                <div class="intro">
-                    <h1 style="font-size: 4rem">b0510</h1>
+                <div class="intro hero">
+                    <h1>b0510</h1>
                     <p>
                         CTF player @
-                        <a href="https://rootrunners.dev/" target="_blank"
-                            >RootRunners</a
-                        >.
+                        <a href="https://rootrunners.dev/" target="_blank" rel="noopener noreferrer">RootRunners</a>.
                     </p>
                     <p>
-                        breakin things to understand how they work.
-                        <br>
+                        breaking things to understand how they work.<br />
                         into websec, occasionally reverse engineering.
                     </p>
                 </div>
 
                 <div class="terminal-block" id="termBlock">
-                    <pre
-                        id="termOutput"
-                    ><span class="term-prompt">$</span> <span class="term-cmd">whoami</span>
+                    <pre id="termOutput"><span class="term-prompt">$</span> <span class="term-cmd">whoami</span>
 <span class="term-out">b0510</span>
 
 <span class="term-prompt">$</span> <span class="term-cmd">cat interests.txt</span>
 <span class="term-out">low-level / websec / android</span>
 </pre>
                     <div id="term-input-line">
-                        <span
-                            class="term-prompt"
-                            style="
-                                margin-right: 0.4rem;
-                                font-family: var(--mono);
-                                font-size: 0.8rem;
-                            "
-                            >$</span
-                        ><input
-                            type="text"
-                            id="termInput"
-                            autocomplete="off"
-                            spellcheck="false"
-                            placeholder="type a command..."
-                        />
+                        <span class="term-prompt">$</span>
+                        <input type="text" id="termInput" autocomplete="off" spellcheck="false" placeholder="type a command..." />
                     </div>
                 </div>
 
-                <!--
-                <section id="about">
-                    <p class="section-title">about</p>
-                    <div class="about-grid">
-                        <div class="about-item">
-                            <span class="about-label">mission</span>
-                            <span class="about-value"
-                                >Working towards TeamItaly. Practicing through
-                                HTB, pwn.college and CTFs.</span
-                            >
-                        </div>
-                        <div class="about-item">
-                            <span class="about-label">focus</span>
-                            <span class="about-value"
-                                >Web security but with a strong interest in
-                                android reverse engineering.</span
-                            >
-                        </div>
-                        <div class="about-item">
-                            <span class="about-label">learning</span>
-                            <span class="about-value"
-                                >Constantly absorbing new attack techniques and
-                                defense mechanisms. Currently studying for HTB
-                                CPTS.</span
-                            >
-                        </div>
-                        <div class="about-item">
-                            <span class="about-label">since</span>
-                            <span class="about-value"
-                                >Breaking things since 2024.</span
-                            >
-                        </div>
-                    </div>
-                </section>
-                -->
-
                 <section id="skills">
                     <p class="section-title">languages</p>
-                    <div class="tag-list" style="margin-bottom: 2rem">
+                    <div class="tag-list spaced">
                         <span class="tag">Go</span>
                         <span class="tag">Python</span>
                         <span class="tag">C/C++</span>
@@ -175,16 +97,8 @@
                     <div class="project-list">
                         <div class="project-item">
                             <div>
-                                <a
-                                    class="project-name"
-                                    href="https://github.com/bosioF/Privy"
-                                    target="_blank"
-                                    >Privy</a
-                                >
-                                <p class="project-desc">
-                                    A minimalist, peer-to-peer (P2P) encrypted
-                                    chat application written in Go.
-                                </p>
+                                <a class="project-name" href="https://github.com/bosioF/Privy" target="_blank" rel="noopener noreferrer">Privy</a>
+                                <p class="project-desc">A minimalist, peer-to-peer (P2P) encrypted chat application written in Go.</p>
                                 <div class="project-stack">
                                     <span class="tag">Go</span>
                                     <span class="tag">E2EE</span>
@@ -195,37 +109,22 @@
                         </div>
                         <div class="project-item">
                             <div>
-                                <a
-                                    class="project-name"
-                                    href="https://customly.it"
-                                    target="_blank"
-                                    >Customly</a
-                                >
+                                <a class="project-name" href="https://customly.it" target="_blank" rel="noopener noreferrer">Customly</a>
                                 <p class="project-desc">
-                                    Connecting clients with independent customizers for unique, tailor-made clothing.
-                                    <br>
+                                    Connecting clients with independent customizers for unique, tailor-made clothing.<br />
                                     I lead security and infrastructure.
                                 </p>
                                 <div class="project-stack">
                                     <span class="tag">Web</span>
-                                    <span class="tag">Cloudfare</span>
+                                    <span class="tag">Cloudflare</span>
                                 </div>
                             </div>
                             <span class="status-badge active">active</span>
                         </div>
                         <div class="project-item">
                             <div>
-                                <a
-                                    class="project-name"
-                                    href="https://github.com/bosioF/OlicyberWriteUps"
-                                    target="_blank"
-                                    >Olicyber Write-ups</a
-                                >
-                                <p class="project-desc">
-                                    Complete collection of detailed CTF
-                                    write-ups for Olicyber challenges, with
-                                    frequent updates.
-                                </p>
+                                <a class="project-name" href="https://github.com/bosioF/OlicyberWriteUps" target="_blank" rel="noopener noreferrer">Olicyber Write-ups</a>
+                                <p class="project-desc">Complete collection of detailed CTF write-ups for Olicyber challenges, with frequent updates.</p>
                                 <div class="project-stack">
                                     <span class="tag">CTF</span>
                                     <span class="tag">Write-ups</span>
@@ -235,17 +134,8 @@
                         </div>
                         <div class="project-item">
                             <div>
-                                <a
-                                    class="project-name"
-                                    href="https://github.com/Nick-Maro/DockerChat"
-                                    target="_blank"
-                                    >DockerChat</a
-                                >
-                                <p class="project-desc">
-                                    Docker-based end-to-end encrypted chat
-                                    application simulating a secure network
-                                    environment.
-                                </p>
+                                <a class="project-name" href="https://github.com/Nick-Maro/DockerChat" target="_blank" rel="noopener noreferrer">DockerChat</a>
+                                <p class="project-desc">Docker-based end-to-end encrypted chat application simulating a secure network environment.</p>
                                 <div class="project-stack">
                                     <span class="tag">Docker</span>
                                     <span class="tag">Bun</span>
@@ -259,45 +149,27 @@
                         </div>
                         <div class="project-item">
                             <div>
-                                <a
-                                    class="project-name"
-                                    href="https://github.com/jiramo/jiramo"
-                                    target="_blank"
-                                    >Jiramo</a
-                                >
-                                <p class="project-desc">
-                                    The #1 CRM built for developers.
-                                </p>
+                                <a class="project-name" href="https://github.com/jiramo/jiramo" target="_blank" rel="noopener noreferrer">Jiramo</a>
+                                <p class="project-desc">The #1 CRM built for developers.</p>
                                 <div class="project-stack">
                                     <span class="tag">Go</span>
                                     <span class="tag">TypeScript</span>
                                     <span class="tag">Docker</span>
                                 </div>
                             </div>
-                            <span class="status-badge discontinued">Discontinued</span>
+                            <span class="status-badge discontinued">discontinued</span>
                         </div>
                         <div class="project-item">
                             <div>
-                                <a
-                                    class="project-name"
-                                    href="https://github.com/bosioF/CeditX"
-                                    target="_blank"
-                                    >CeditX</a
-                                >
-                                <p class="project-desc">
-                                    Lightweight hex editor in C for binary file
-                                    analysis. Direct byte editing, hex pattern
-                                    search, safe memory management.
-                                </p>
+                                <a class="project-name" href="https://github.com/bosioF/CeditX" target="_blank" rel="noopener noreferrer">CeditX</a>
+                                <p class="project-desc">Lightweight hex editor in C for binary file analysis. Direct byte editing, hex pattern search, safe memory management.</p>
                                 <div class="project-stack">
                                     <span class="tag">C</span>
                                     <span class="tag">Hex Editor</span>
                                     <span class="tag">Binary Analysis</span>
                                 </div>
                             </div>
-                            <span class="status-badge discontinued"
-                                >discontinued</span
-                            >
+                            <span class="status-badge discontinued">discontinued</span>
                         </div>
                     </div>
                 </section>
@@ -307,30 +179,19 @@
                     <div class="contact-list">
                         <div class="contact-item">
                             <span class="contact-platform">gh</span>
-                            <a href="https://github.com/bosioF" target="_blank"
-                                >@bosioF</a
-                            >
+                            <a href="https://github.com/bosioF" target="_blank" rel="noopener noreferrer">@bosioF</a>
                         </div>
                         <div class="contact-item">
                             <span class="contact-platform">lnkdin</span>
-                            <a
-                                href="https://www.linkedin.com/in/federico-bosio-41a046352/"
-                                target="_blank"
-                                >here</a
-                            >
+                            <a href="https://www.linkedin.com/in/federico-bosio-41a046352/" target="_blank" rel="noopener noreferrer">here</a>
                         </div>
                         <div class="contact-item">
                             <span class="contact-platform">tg</span>
-                            <a href="https://t.me/bxsi0" target="_blank"
-                                >@bxsi0</a
-                            >
+                            <a href="https://t.me/bxsi0" target="_blank" rel="noopener noreferrer">@bxsi0</a>
                         </div>
-                        <div class="contact-item" style="opacity: 0;">
+                        <div class="contact-item hidden-flag">
                             <span class="contact-platform"></span>
-                            <a href="https://pastebin.com/irCDqJ9x" target="_blank"
-                                >click me</a
-                            >
-                        </div>
+                            <a href="https://pastebin.com/irCDqJ9x" target="_blank" rel="noopener noreferrer">click me</a>
                         </div>
                     </div>
                 </section>
@@ -340,12 +201,9 @@
         <footer>
             <div class="inner">
                 <p>&copy; 2026 Federico Bosio</p>
-                <a href="https://github.com/bosioF" target="_blank"
-                    >github.com/bosioF</a
-                >
+                <a href="https://github.com/bosioF" target="_blank" rel="noopener noreferrer">github.com/bosioF</a>
             </div>
         </footer>
         <script src="src/js/main.js"></script>
-        <script src="src/js/theme.js"></script>
     </body>
 </html>
