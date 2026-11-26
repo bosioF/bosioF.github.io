@@ -57,7 +57,7 @@
 
                     <h2 class="section-title">Description</h2>
                     <p>Porter Parcel's help center embeds a Preact chat widget as an iframe and sends it questions via <code>postMessage</code>. The admin bot stores the flag in a <code>flag</code> cookie on the app origin, so the goal is to run script inside the widget's origin.</p>
-                    <p><strong>Files provided:</strong> <code>index.html</code>, <code>widget.html</code>, <code>widget.js</code>, <code>site.js</code>, <code>site.css</code>, <code>home.css</code>, <code>widget.css</code></p>
+                    <p><strong>Files provided:</strong> <code>web app source code</code></p>
 
                     <h2 class="section-title">Approach</h2>
                     <p>The intended message path is narrow: the FAQ page has one button, <code>site.js</code> posts a <strong>string</strong> to the widget iframe, and the widget renders it. The vulnerability is that the widget trusts this contract blindly — it does not validate the parent's origin, does not enforce that <code>content</code> is a string, and the widget page is framable by anyone.</p>
